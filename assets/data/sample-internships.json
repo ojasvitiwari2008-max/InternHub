@@ -1,0 +1,71 @@
+[
+  {
+    "id": "stripe-frontend",
+    "title": "Frontend Engineering Intern",
+    "company": "Stripe",
+    "industry": "Financial Infrastructure",
+    "domain": "Development",
+    "workMode": "Hybrid",
+    "location": "San Francisco, CA",
+    "duration": "12 Weeks",
+    "description": "Join Stripe's Dashboard Experience team to design and build fast, accessible merchant interfaces used by millions of businesses worldwide. You will pair with staff engineers, ship production React and TypeScript code, and participate in weekly architecture reviews.",
+    "skills": ["React", "TypeScript", "HTML & CSS", "REST APIs", "Git"],
+    "responsibilities": [
+      "Build reusable, accessible UI components for merchant billing workflows.",
+      "Collaborate with product designers to refine micro-interactions and responsive layouts.",
+      "Write unit and integration tests to maintain high reliability across releases.",
+      "Participate in code reviews and present your summer project to engineering leadership."
+    ]
+  },
+  {
+    "id": "figma-product-design",
+    "title": "Product Design Intern",
+    "company": "Figma",
+    "industry": "Collaborative Design Tools",
+    "domain": "Design",
+    "workMode": "Remote",
+    "location": "New York, NY",
+    "duration": "12 Weeks",
+    "description": "Work alongside product designers, researchers, and engineers to craft intuitive workflows for millions of creators.",
+    "skills": ["Figma", "Interaction Design", "Prototyping", "User Research", "Design Systems"],
+    "responsibilities": [
+      "Conduct usability sessions and translate findings into clear iterations.",
+      "Build high-fidelity prototypes for new collaboration workflows.",
+      "Contribute components and usage guidelines to the shared design system."
+    ]
+  },
+  {
+    "id": "datadog-data-science",
+    "title": "Data Science Intern",
+    "company": "Datadog",
+    "industry": "Cloud Observability",
+    "domain": "Data",
+    "workMode": "On-site",
+    "location": "Boston, MA",
+    "duration": "10 Weeks",
+    "description": "Model high-volume telemetry streams to help customers detect infrastructure anomalies faster.",
+    "skills": ["Python", "SQL", "Statistics", "Pandas", "Data Visualization"],
+    "responsibilities": [
+      "Explore large time-series datasets for seasonal and outlier patterns.",
+      "Prototype and benchmark anomaly detection models.",
+      "Communicate findings in clear weekly team memos."
+    ]
+  },
+  {
+    "id": "cloudflare-cloud-security",
+    "title": "Cloud Security Intern",
+    "company": "Cloudflare",
+    "industry": "Network Security & Edge Cloud",
+    "domain": "Security",
+    "workMode": "Remote",
+    "location": "Austin, TX",
+    "duration": "12 Weeks",
+    "description": "Automate vulnerability detection, harden cloud identity policies, and assist with threat modeling across edge microservices.",
+    "skills": ["Network Security", "Linux", "Go or Python", "IAM", "Threat Modeling"],
+    "responsibilities": [
+      "Audit cloud configuration templates for least-privilege improvements.",
+      "Develop automated checks to flag misconfigurations in CI/CD pipelines.",
+      "Assist engineers with triage and root-cause documentation."
+    ]
+  }
+]
