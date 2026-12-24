@@ -69,6 +69,15 @@ InternHub is a React Native mobile application built with Expo and TypeScript. I
 | AsyncStorage | Local data persistence |
 | Expo EAS | Android APK builds |
 
+## 📲 Download InternHub
+
+Download the latest Android version:
+
+[⬇️ Download InternHub v1.0.0](https://github.com/ojasvitiwari2008-max/InternHub/releases/tag/v1.0.0)
+
+**Platform:** Android  
+**Version:** 1.0.0 
+
 ## Project Structure
 
 ```text
