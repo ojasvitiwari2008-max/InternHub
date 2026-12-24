@@ -16,8 +16,6 @@ export function EmptySearchState({
 }: EmptySearchStateProps) {
   return (
     <View style={styles.container}>
-
-      {/* Empty Search Illustration */}
       <View style={styles.illustrationContainer}>
         <Image
           source={require('../../assets/images/empty_search_illustration.jpg')}
@@ -27,7 +25,6 @@ export function EmptySearchState({
         />
       </View>
 
-      {/* Heading and Description */}
       <View style={styles.textContainer}>
         <Text style={styles.heading}>
           No internships found.
@@ -38,7 +35,6 @@ export function EmptySearchState({
         </Text>
       </View>
 
-      {/* Clear Filters Button */}
       <View style={styles.buttonContainer}>
         <Pressable
           onPress={onClearFilters}
@@ -53,7 +49,6 @@ export function EmptySearchState({
           </Text>
         </Pressable>
       </View>
-
     </View>
   );
 }
@@ -62,15 +57,16 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
     alignItems: 'center',
-    justifyContent: 'center',
+    justifyContent: 'flex-start',
     paddingHorizontal: 20,
-    paddingVertical: 24,
-    gap: 16,
+    paddingTop: 20,
+    paddingBottom: 12,
+    gap: 12,
   },
 
   illustrationContainer: {
-    width: 176,
-    height: 176,
+    width: 140,
+    height: 140,
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -84,16 +80,15 @@ const styles = StyleSheet.create({
   textContainer: {
     alignItems: 'center',
     maxWidth: 280,
-    gap: 8,
+    gap: 6,
   },
 
   heading: {
-    fontSize: 24,
-    lineHeight: 30,
+    fontSize: 22,
+    lineHeight: 28,
     fontWeight: '700',
     color: '#00142F',
     textAlign: 'center',
-    letterSpacing: -0.25,
   },
 
   description: {
@@ -106,7 +101,7 @@ const styles = StyleSheet.create({
 
   buttonContainer: {
     width: 220,
-    paddingTop: 8,
+    paddingTop: 4,
   },
 
   clearButton: {
