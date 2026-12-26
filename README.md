@@ -1,196 +1,193 @@
-# InternHub – Internship Discovery Mobile App
+# InternHub – Internship Discovery App
 
-InternHub is a React Native mobile application built with Expo and TypeScript. It helps students discover internship opportunities, explore role details, save interesting positions, track applications, and manage their profiles.
+<p align="center">
+  <strong>Discover internships. Save opportunities. Track your career journey.</strong>
+</p>
 
-## Features
+InternHub is a React Native mobile application that helps students discover internship opportunities, explore role details, save interesting positions, track applications, and manage their professional profiles.
 
-### Internship Discovery
-- Browse available internship opportunities.
-- Search by internship title, company, domain, work mode, location, and skills.
-- Filter internships by domain:
-  - Development
-  - Design
-  - Data
-  - Security
-- View detailed internship information.
-- Get clear loading, error, and empty-search states.
+## 📱 App Listing
+
+**App Name:** InternHub
+
+**Category:** Education / Career Development
+
+**Platform:** Android
+
+**Version:** 1.0.0
+
+**Short Description:**
+
+Discover internship opportunities, search by domain, save interesting positions, and manage your applications in one place.
+
+### Key Features
+
+- 🔍 Discover and search internship opportunities.
+- 🎯 Filter internships by Development, Design, Data, and Security.
+- 📄 Explore detailed internship information.
+- 🔖 Save interesting internships.
+- 📋 Track submitted applications and their status.
+- 👤 Create and manage your profile.
+- 🔔 Receive application-related notifications.
+- ☁️ Synchronize account information using Supabase.
+
+## 📸 App Screenshots
+
+### Explore Internships
+![Home Screen](screenshots/home.png)
+
+### Internship Details
+![Internship Details](screenshots/details.png)
 
 ### Saved Internships
-- Bookmark interesting internships.
-- View saved opportunities in a dedicated section.
-- Automatically synchronize saved internships with the user's account.
+![Saved Internships](screenshots/saved.png)
 
-### Application Tracking
-- Apply to internships.
-- View submitted applications.
-- Track application status.
-- Withdraw applications when needed.
+### Applied Internships
+![Applied Internships](screenshots/applied.png)
 
-### User Authentication and Profile
-- Sign up and log in using email and password.
-- Manage personal profile information.
-- Maintain account-specific user data.
-- Synchronize profile information with Supabase.
+### User Profile
+![User Profile](screenshots/profile.png)
 
-### Notifications
-- Receive application-related notifications.
-- Mark individual notifications as read.
-- Mark all notifications as read.
-- Retain notification data across sessions.
+## 📐 Responsive Layout Testing
 
-### Data Persistence
-- AsyncStorage for local data persistence.
-- Supabase for cloud storage and synchronization.
-- Account-specific saved internships, applications, profiles, and notifications.
+The application was also checked using different screen dimensions.
 
-## App Screenshots
+Large-screen testing screenshots:
 
-| Explore | Internship Details |
-|---|---|
-| <img src="screenshots/home.png" width="200" alt="Explore Screen" /> | <img src="screenshots/details.png" width="200" alt="Internship Details" /> |
+- [Large Home Screen](screenshots/large-home.png)
+- [Large Internship Details](screenshots/largge-details.png)
+- [Large Saved Screen](screenshots/large-saved.png)
+- [Large Applied Screen](screenshots/large-applied.png)
+- [Large Profile Screen](screenshots/large-profile.png)
 
-| Saved Internships | Applied Internships |
-|---|---|
-| <img src="screenshots/saved.png" width="200" alt="Saved Internships" /> | <img src="screenshots/applied.png" width="200" alt="Applied Internships" /> |
+## 📥 Download InternHub
 
-| Notifications | User Profile |
-|---|---|
-| <img src="screenshots/notifications.png" width="200" alt="Notifications" /> | <img src="screenshots/profile.png" width="200" alt="User Profile" /> |
+**Latest Android Release:**
 
-## Tech Stack
+[⬇️ Download InternHub v1.0.0 (APK)](https://github.com/ojasvitiwari2008-max/InternHub/releases/tag/v1.0.0)
+
+- Platform: Android
+- Version: 1.0.0
+- Package ID: com.internhub.app
+- Build format: APK
+
+Download the APK from GitHub Releases and install it on your Android device.
+
+## 🛠️ Technology Stack
 
 | Technology | Purpose |
 |---|---|
 | React Native | Mobile application development |
-| Expo SDK 58 | Development and native app builds |
+| Expo SDK 58 | Development and native builds |
 | TypeScript | Type-safe development |
 | React Navigation | Screen navigation |
-| Supabase | Backend, database, and authentication |
+| Supabase | Backend, database and authentication |
 | AsyncStorage | Local data persistence |
-| Expo EAS | Android APK builds |
+| Expo EAS | Android APK generation |
 
-## 📲 Download InternHub
+## 🔐 Privacy Note
 
-Download the latest Android version:
+InternHub uses Supabase for authentication, database storage, and account synchronization.
 
-[⬇️ Download InternHub v1.0.0](https://github.com/ojasvitiwari2008-max/InternHub/releases/tag/v1.0.0)
+- Account information is stored using Supabase.
+- Saved internships and applications are associated with user accounts.
+- Row Level Security (RLS) policies help protect account-specific records.
+- Supabase credentials are configured through environment variables.
+- The application does not require users to share their Supabase service-role credentials.
 
-**Platform:** Android  
-**Version:** 1.0.0 
+Users should use their own Supabase project credentials when configuring their own instance.
 
-## Project Structure
+## 🧪 Testing Notes
 
-```text
-expo-app/
-│
-├── assets/
-│   ├── branding/
-│   └── images/
-│
-├── src/
-│   ├── components/
-│   ├── config/
-│   ├── context/
-│   ├── data/
-│   ├── hooks/
-│   ├── navigation/
-│   ├── screens/
-│   ├── services/
-│   ├── theme/
-│   └── types/
-│
-├── app.json
-├── eas.json
-├── package.json
-├── tsconfig.json
-└── README.md
-```
+The following checks were completed:
 
-## Getting Started
+| Test | Result |
+|---|---|
+| Expo Doctor | 20/20 checks passed |
+| TypeScript validation | Passed |
+| Android APK build | Successful |
+| Android installation | Successful |
+| Application launch | Successful |
+| Small-screen testing | Completed |
+| Large-screen browser testing | Completed |
+| GitHub Release | Published |
+
+## 🚀 Getting Started
 
 ### Prerequisites
-
-Install the following:
 
 - Node.js
 - npm
 - Visual Studio Code
-- Expo Go on your Android or iOS device
+- Expo Go (for development)
 
-### 1. Install Dependencies
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/ojasvitiwari2008-max/InternHub.git
+```
+
+### 2. Install Dependencies
 
 ```bash
 npm install
 ```
 
-### 2. Configure Environment Variables
+### 3. Configure Environment Variables
 
 Create a `.env` file in the project root.
 
-Add your Supabase project credentials:
+Add your own Supabase credentials:
 
-EXPO_PUBLIC_SUPABASE_URL=https://zmihlhgvifjeezvyidjh.supabase.co
-EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY=sb_publishable_7waFouFn-oSvLA_TLIvVTQ_Htiln_iy
-Use your own Supabase project URL and publishable key.
+```env
+EXPO_PUBLIC_SUPABASE_URL=your_supabase_project_url
+EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY=your_supabase_publishable_key
+```
 
-Never include Supabase service-role keys or other secret credentials in a mobile application.
+Never include service-role keys or other secret credentials in a mobile application or public repository.
 
-3. Start the Application
+### 4. Start the Application
 
+```bash
 npx expo start
+```
 
-Scan the QR code using Expo Go to run the application on your mobile device.
+Scan the QR code using Expo Go.
 
-Backend Configuration
+## 🏗️ Android Release Build
 
-InternHub uses Supabase for backend services.
+InternHub uses Expo Application Services (EAS).
 
-The application uses the following backend resources:
+Log in:
 
-Supabase Authentication
-
-internships – internship listings
-
-profiles – user profile information
-
-saved_internships – saved internship records
-
-applications – application records
-
-notifications – user notifications
-
-Row Level Security (RLS) policies are used to restrict account-specific information to the authenticated user.
-
-To run your own instance, configure the corresponding Supabase tables, authentication settings, permissions, and RLS policies.
-
-Android APK Build
-
-InternHub uses Expo Application Services (EAS) to generate Android APK builds.
-
-Log in to EAS:
-
+```bash
 npx eas-cli login
+```
 
-Build the Android APK:
+Generate an Android APK:
 
+```bash
 npx eas-cli build --platform android --profile preview
+```
 
-Make sure the required Supabase environment variables are configured in the EAS preview environment before building.
+## ✅ Code Validation
 
-TypeScript Validation
+Run TypeScript validation:
 
-Check the project for TypeScript errors:
+```bash
+npm run typecheck
+```
 
-npx tsc --noEmit
+Run Expo configuration checks:
 
-Expo Configuration Check
-
-Run Expo Doctor to check project configuration and dependency compatibility:
-
+```bash
 npx expo-doctor
+```
 
-Project Goal
+## 🎯 Project Goal
 
-The goal of InternHub is to provide students with a simple and organized platform to discover internships, manage opportunities, track applications, and maintain their professional profiles through a mobile application.
+InternHub aims to simplify internship discovery and application management by providing students with an organized platform to explore opportunities and manage their career journey.
 
-Built with React Native, Expo, TypeScript, and Supabase.
+---
+
+**Built with React Native, Expo, TypeScript, and Supabase.**
